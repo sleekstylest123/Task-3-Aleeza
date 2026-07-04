@@ -1,0 +1,21 @@
+job_role,skills
+Data Scientist,Python SQL Machine_Learning Statistics Data_Analysis NumPy Pandas Matplotlib Scikit_Learn Deep_Learning
+Machine Learning Engineer,Python TensorFlow PyTorch Scikit_Learn Deep_Learning Neural_Networks MLOps Docker Kubernetes
+AI Engineer,Python TensorFlow PyTorch NLP Computer_Vision Deep_Learning Transformers LLMs Hugging_Face
+Data Analyst,SQL Excel Python Tableau Power_BI Data_Visualization Statistics Data_Cleaning Pandas
+Data Engineer,Python SQL Spark Hadoop Kafka AWS Airflow ETL PostgreSQL MongoDB
+Backend Developer,Python Java Node.js SQL REST_APIs Django Flask PostgreSQL MongoDB Docker
+Frontend Developer,HTML CSS JavaScript React Vue Angular TypeScript Tailwind Figma
+Full Stack Developer,HTML CSS JavaScript React Node.js Python Django SQL MongoDB Docker
+DevOps Engineer,AWS Docker Kubernetes CI_CD Git Jenkins Linux Terraform Ansible Bash
+Cloud Architect,AWS Azure GCP Docker Kubernetes Terraform Networking Security Cloud_Computing
+Cybersecurity Engineer,Network_Security Ethical_Hacking Penetration_Testing Linux Firewalls Cryptography SIEM
+Mobile Developer,Flutter React_Native Swift Kotlin Java Android iOS Firebase REST_APIs
+Blockchain Developer,Solidity Ethereum Smart_Contracts Web3 JavaScript Python Cryptography
+Database Administrator,SQL PostgreSQL MySQL MongoDB Oracle Database_Design Backup_Recovery Performance_Tuning
+Systems Engineer,Linux Bash C C++ Networking Embedded_Systems OS_Concepts Hardware
+NLP Engineer,Python NLP Transformers BERT GPT Hugging_Face Text_Classification Sentiment_Analysis SpaCy NLTK
+Computer Vision Engineer,Python OpenCV TensorFlow PyTorch Image_Processing CNN Object_Detection YOLO
+QA Engineer,Manual_Testing Automation_Testing Selenium Python Java JIRA Bug_Tracking REST_APIs
+Product Manager,Agile Scrum JIRA Roadmapping Data_Analysis Communication SQL Figma
+UI UX Designer,Figma Adobe_XD Wireframing Prototyping CSS HTML User_Research Design_Systems
